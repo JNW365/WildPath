@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adventure Selector</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- header -->
+    <header class="site-header">
+        <a href="#" class="site-logo">
+            <img src="images\WILDPATH3a.png" alt="company-logo">
+        </a>
+        <nav class="site-nav" aria-label="Main navigation">
+            <a href="#custom-adventures">Custom Adventures</a>
+            <a href="#about">About</a>
+        </nav>
+    </header>
+    <!-- hero -->
+    <main>
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="hero-background"></div>
+            <div class="hero-background-next"></div>
+
+            <div class="hero-layout">
+
+            <!-- LEFT COLUMN -->
+            <div class="hero-left">
+
+                <div class="hero-content">
+                    <p class="hero-eyebrow">FIND YOUR NEXT ESCAPE</p>
+
+                    <h1 id="hero-title">Adventure Awaits</h1>
+
+                    <p class="hero-description">
+                        Discover incredible places, explore the outdoors, and find the adventure that's right for you.
+                    </p>
+
+                    <a href="#adventures" class="hero-button">
+                        Explore Adventures
+                    </a>
+                </div>
+
+                <!-- ADVENTURE OPTIONS -->
+                <div class="adventure-selector" id="adventures">
+                    <p class="selector-label">CHOOSE YOUR ADVENTURE</p>
+
+                    <div class="adventure-options">
+                        <button class="adventure-option" type="button" data-adventure="biking">
+                            Mountain Biking
+                        </button>
+
+                        <button class="adventure-option" type="button" data-adventure="hiking">
+                            Hiking
+                        </button>
+
+                        <button class="adventure-option" type="button" data-adventure="kayaking">
+                            Kayaking
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- RIGHT COLUMN -->
+            <div class="hero-panel">
+                <!-- why wildpath -->
+                <div class="why-wildpath">
+                    <h2>Why Wildpath?</h2>
+
+                    <p class="panel-intro">
+                        Adventure is better when it's personal.
+                    </p>
+
+                    <p>
+                        At Wildpath, we believe the best outdoor experiences
+                        are the ones that stay with you. Whether you're
+                        exploring mountain trails, discovering hidden hiking
+                        paths, or paddling quiet waterways, we're here to help
+                        you make the most of every adventure.
+                    </p>
+                    <div class="wildpath-highlights">
+                        <div class="highlight">
+                            <h3>Explore More</h3>
+                            <p>Discover incredible outdoor destinations.</p>
+                        </div>
+                        <div class="highlight">
+                            <h3>Adventure Your Way</h3>
+                            <p>Experiences designed around your interests.</p>
+                        </div>
+                        <div class="highlight">
+                            <h3>Make Memories</h3>
+                            <p>Get outside and experience somthing extraordinary.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Inquiry Form -->
+                <div class="adventure-form">
+                    <h2>Let's Plan Your Adventure</h2>
+                    <p>Tell us a little about the adventure you're interested in.</p>
+                    <form action="#" id="adventure-inquiry">
+                        <input type="hidden" name="adventure" id="selected-adventure">
+
+                        <div class="form-group">
+                            <label for="visitor-name">Your Name</label>
+                            <input type="text" id="visitor-name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="visitor-email">Email Address</label>
+                            <input type="email" id="visitor-email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="participants">Number of Participants</label>
+                            <select id="participants" name="participants">
+                                <option value="1">1</option>
+                                <option value="2">2</option>
+                                <option value="3">3</option>
+                                <option value="4">4</option>
+                                <option value="5+">5 or more</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="visitor-message">Additional Information</label>
+                            <textarea name="message" id="visitor-message" rows="3"></textarea>
+                        </div>
+                        <button type="submit" class="form-button">Request Information</button>
+                    </form>
+                    <div class="form-confirmation" id="form-confirmation" hidden>
+                        <h3>Thanks for Your Interest!</h3>
+                            <p>
+                                Your adventure request has been received.<br>
+                                <span>*This is a portfolio demonstration, so no information
+                                has actually been submitted.</span>
+                            </p>
+                    </div>
+                </div>
+            </div>
+
+            </div>
+        </section>
+        <!-- custom adventures -->
+         <section class="custom-adventures" id="custom-adventures">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="eyebrow">Your Adventure, Your Way</p>
+                    <h2>Let's Create Something Unforgettable</h2>
+                    <p>Have something special in mind? Whether it's a weekend
+                       escape or a multi-day expedition, we'll help you bring
+                       your outdoor adventure to life.
+                    </p>
+                </div>
+                <div class="custom-adventure-form">
+                    <h3>Tell Us About Your Adventure</h3>
+                    <p>Give us a few details and let's start planning</p>
+                    <form action="#" id="custom-adventure-form">
+                        <div class="form-group">
+                            <label for="custom-name">Your Name</label>
+                            <input type="text" id="custom-name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="custom-email">Email Address</label>
+                            <input type="email" id="custom-email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="custom-type">What Kind of Adventure?</label>
+                            <select id="custom-type" name="adventure-type" required>
+                                <option value="">Choose an adventure</option>
+                                <option value="hiking">Hiking</option>
+                                <option value="biking">Mountain Biking</option>
+                                <option value="kayaking">Kayaking</option>
+                                <option value="multi-day">Multi-Day Expedition</option>
+                                <option value="other">Something Else</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="custom-details">Tell Us What You Have in Mind</label>
+                            <textarea name="details" id="custom-details" rows="5"></textarea>
+                        </div>
+                        <button type="submit" class="form-button">Start Planning</button>
+                    </form>
+                    <div class="custom-form-confirmation" id="custom-form-confirmation" hidden>
+                        <h3>Thanks for Reaching Out!</h3>
+                        <p>
+                            We're excited to hear about your adventure ideas!<br>
+                            <span>*This is a portfolio demonstration. No personal
+                            information has been collected or submitted.</span>
+                        </p>
+                    </div>
+                </div>
+            </div>
+         </section>
+         <!-- timeline -->
+         <section class="about-wildpath" id="about">
+            <div class="about-container">
+                <div class="about-heading">
+                    <p class="eyebrow">Our Story</p>
+                    <h2>The Journey Behind Wildpath</h2>
+                    <p>
+                       What started as a shared love of the outdoors has grown
+                       into a community built around exploration, discovery,
+                       and unforgettable experiences. 
+                    </p>
+                </div>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-content">
+                            <span class="timeline-year">2018</span>
+                            <h3>The Beginning</h3>
+                            <p>
+                               Wildpath began with a simple idea: make the outdoors
+                               more accessible and help people discover the
+                               incredible experiences waiting beyond their doorstep. 
+                            </p>
+                        </div>
+                        <div class="timeline-image">
+                            <img src="images\caleb-fisher-eZiTbYKgDSs-unsplash.jpg" alt="campers by a campfire">
+                        </div>
+                    </div>
+                    <div class="timeline-item reverse">
+                        <div class="timeline-content">
+                            <span class="timeline-year">2019</span>
+                            <h3>Finding Our Footing</h3>
+                            <p>
+                               Wildpath expanded its offerings with guided hiking and mountain biking experiences, bringing people together through shared adventures on the trail.
+                            </p>
+                        </div>
+                        <div class="timeline-image">
+                            <img src="images\lachlan-cruickshank-S9v_EPJfGys-unsplash.jpg" alt="mountain bike tour">
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-content">
+                            <span class="timeline-year">2021</span>
+                            <h3>Expanding Horizons</h3>
+                            <p>
+                               Kayaking and multi-day excursions became part of the adventure lineup. 
+                            </p>
+                        </div>
+                        <div class="timeline-image">
+                            <img src="images\rune-haugseng-Tgo2oZukkl0-unsplash.jpg" alt="kayakers">
+                        </div>
+                    </div>
+                    <div class="timeline-item reverse">
+                        <div class="timeline-content">
+                            <span class="timeline-year">2023</span>
+                            <h3>Adventure Your Way</h3>
+                            <p>
+                               Custom-designed adventures allowed visitors to create experiences tailored to their interests.
+                            </p>
+                        </div>
+                        <div class="timeline-image">
+                            <img src="images\dennis-vu-nIlfpq8n7js-unsplash.jpg" alt="jungle hikers">
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-content">
+                            <span class="timeline-year">2026</span>
+                            <h3>The Journey Continues</h3>
+                            <p>
+                               Wildpath continues helping people discover new places and create lasting memories. 
+                            </p>
+                        </div>
+                        <div class="timeline-image">
+                            <img src="images\simon-twukN12EN7c-unsplash.jpg" alt="colorful mountain view">
+                        </div>
+                    </div>
+                </div>
+            </div>
+         </section>
+    </main>
+    <footer class="site-footer">
+        <div class="footer-container">
+            <p class="footer-logo">Wild<span>path</span></p>
+            <p class="footer-copyright">&copy; 2026 Wildpath. All Rights Reserved.</p>
+        </div>
+    </footer>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.14.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.14.2/ScrollTrigger.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
