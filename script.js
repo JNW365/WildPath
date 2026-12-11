@@ -189,7 +189,7 @@ adventureForm.addEventListener("submit", (event) => {
   resetTimeline.to(
     {},
     {
-      duration: 4,
+      duration: 0.5,
     },
   );
 
